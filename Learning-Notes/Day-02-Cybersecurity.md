@@ -1,4 +1,4 @@
-# Day-02 Cybersecurity Fundamental
+# Day-02 CIA Triad
 
 ## What is CIA triad?
 
